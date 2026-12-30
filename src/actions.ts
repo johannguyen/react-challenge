@@ -1,6 +1,7 @@
 import {Comment} from './CommentInterface'
 
-export interface Action { type: string, payload:any }
+// Reducer accepts arbitrary Redux action types; known payloads are interpreted by its switch.
+export interface Action { type: string, payload?: unknown }
 
 export const increaseId = () =>({
   type: 'id-increase'

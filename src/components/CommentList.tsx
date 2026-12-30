@@ -1,18 +1,16 @@
 import React from 'react'
 import { connect } from 'react-redux'
-import { Dispatch } from 'redux'
-import { Button, Icon, Typography, Grid, TextField, Box } from '@material-ui/core'
+import { Typography, Grid } from '@material-ui/core'
 
 import { ApplicationState } from '../reducer'
 import {Comment} from '../CommentInterface'
 import CommentRow from './CommentRow'
 
 interface Props {
-  commentList: Array<Comment>,
-  dispatch: Dispatch
+  commentList: Array<Comment>
 }
 
-const CommentList = ({ commentList, dispatch }: Props) => {
+const CommentList = ({ commentList }: Props) => {
     return (
     <>
         <Grid container className="commentHeader">

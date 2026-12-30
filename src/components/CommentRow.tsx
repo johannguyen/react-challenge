@@ -1,11 +1,10 @@
 import React from 'react'
 import { connect } from 'react-redux'
 import { Dispatch } from 'redux'
-import { Button, Icon, Typography, Grid, TextField, Box, Modal, makeStyles } from '@material-ui/core'
+import { Button, Typography, Grid, Box, Modal, makeStyles } from '@material-ui/core'
 import { removeComment } from '../actions'
 import { ApplicationState } from '../reducer'
 import {Comment} from '../CommentInterface'
-import { purple, red } from '@material-ui/core/colors'
 
 interface Props {
   comment: Comment,
