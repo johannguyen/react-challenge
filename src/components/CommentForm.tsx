@@ -1,7 +1,7 @@
 import React from 'react'
 import { connect } from 'react-redux'
 import { Dispatch } from 'redux'
-import { Button, Icon, Typography, Grid, TextField, Box } from '@material-ui/core'
+import { Button, Typography, Grid, TextField, Box } from '@material-ui/core'
 
 import { setInputName, setInputDescription, setInputComment, addComment, increaseId, clearInputs } from '../actions'
 import { ApplicationState } from '../reducer'
